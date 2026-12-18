@@ -566,7 +566,7 @@ footer a:hover{color:var(--accent)}
     <canvas id="spiral" aria-hidden="true"></canvas>
     <div class="helix-head">
       <div class="eyebrow mono" data-i18n="gal.eyebrow">Galeria</div>
-      <h2 data-i18n="gal.h2">Seis produtos.<br>Um scroll.</h2>
+      <h2 data-i18n="gal.h2">Oito produtos.<br>Um scroll.</h2>
     </div>
     <div class="helix-hint" data-i18n="gal.hint">role para girar<br>clique para abrir</div>
     <div class="helix-stage" id="helix">
@@ -576,6 +576,8 @@ footer a:hover{color:var(--accent)}
       <a class="hcard" href="#p-cubo" data-name="Cubo Mágico Solver" data-pt="Visão computacional no navegador" data-en="Computer vision in the browser"><img src="img/cubo.jpg" alt="Cubo Mágico Solver" loading="lazy"><span><b>04</b>Cubo Mágico</span></a>
       <a class="hcard" href="#p-vieira" data-name="Vieira Construções" data-pt="Catálogo e orçamento PWA" data-en="Catalog and quotes PWA"><img src="img/vieira.jpg" alt="Vieira Construções" loading="lazy"><span><b>05</b>Vieira Construções</span></a>
       <a class="hcard" href="#p-joel" data-name="Joel Constância" data-pt="Site oficial de campanha" data-en="Official campaign website"><img src="img/joel.jpg" alt="Joel Constância" loading="lazy"><span><b>06</b>Joel Constância</span></a>
+      <a class="hcard" href="#p-fitpro" data-name="FitPro" data-pt="Plataforma para personal trainers" data-en="Platform for personal trainers"><img src="img/fitpro.jpg" alt="FitPro" loading="lazy"><span><b>07</b>FitPro</span></a>
+      <a class="hcard" href="#p-jaguar" data-name="JaguarAprova" data-pt="Preparatório para ENEM e vestibulares" data-en="Exam prep platform"><img src="img/jaguaraprova.jpg" alt="JaguarAprova" loading="lazy"><span><b>08</b>JaguarAprova</span></a>
     </div>
     <div class="helix-label" id="hlabel"><b>HorusPonto</b><span>Ponto eletrônico multiempresa</span></div>
     <div class="helix-progress"><i id="hprog"></i></div>
@@ -733,6 +735,53 @@ footer a:hover{color:var(--accent)}
           </div>
         </div>
       </article>
+
+      <!-- FitPro -->
+      <article id="p-fitpro" class="panel rv" data-tilt>
+        <div class="shot">
+          <span class="idx">07</span><span class="badge">Web + Mobile · <span data-i18n="live">no ar</span></span>
+          <div class="ph"><b>FitPro</b><span>NestJS · Next.js · React Native</span></div>
+          <img src="img/fitpro.jpg" alt="Tela de entrada do FitPro" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="info">
+          <span class="kind" data-i18n="p7.k">Plataforma para personal trainers</span>
+          <h3 data-i18n="p7.t">FitPro</h3>
+          <p data-i18n="p7.p">Sistema para o personal acompanhar os alunos de ponta a ponta: treinos, plano alimentar, avaliação física e evolução. O aluno recebe o convite por e-mail e acompanha tudo pela web ou pelo app.</p>
+          <ul class="hl">
+            <li data-i18n="p7.l1">Avaliação física pelos protocolos Pollock (7 dobras) e Guedes (3 dobras), com massa magra e gorda calculadas na hora.</li>
+            <li data-i18n="p7.l2">Calculadora de TDEE e metas de macros, dieta montada a partir de uma base de alimentos e fotos de evolução.</li>
+            <li data-i18n="p7.l3">Uma API NestJS atende o site em Next.js e o app em React Native (Expo), com os dados isolados por personal.</li>
+          </ul>
+          <div class="tags"><span>NestJS</span><span>Next.js 16</span><span>React Native</span><span>Expo</span><span>Prisma</span><span>SQLite</span><span>JWT</span><span>Docker</span></div>
+          <div class="links">
+            <a class="link" href="https://fitpro.brunosantos-dev.duckdns.org/" target="_blank" rel="noopener"><span data-i18n="visit">Acessar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- JaguarAprova -->
+      <article id="p-jaguar" class="panel rev rv" data-tilt>
+        <div class="shot">
+          <span class="idx">08</span><span class="badge">EdTech · <span data-i18n="client">cliente real</span></span>
+          <div class="ph"><b>JaguarAprova</b><span>Next.js · Supabase · Cloudflare</span></div>
+          <img src="img/jaguaraprova.jpg" alt="Página inicial do JaguarAprova" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="info">
+          <span class="kind" data-i18n="p8.k">Preparatório para ENEM e vestibulares</span>
+          <h3 data-i18n="p8.t">JaguarAprova</h3>
+          <p data-i18n="p8.p">Plataforma de estudos que desenvolvo para um cliente: site de vendas, área do aluno, área do professor e painel administrativo. Junta videoaulas, questões comentadas, simulados com tempo de prova, flashcards e um tutor com IA.</p>
+          <ul class="hl">
+            <li data-i18n="p8.l1">Assinatura recorrente e compra avulsa no cartão ou Pix pela API do Mercado Pago, com acesso liberado por curso e por ferramenta.</li>
+            <li data-i18n="p8.l2">Supabase com RLS em todas as tabelas, vídeos no Bunny Stream e tutor com IA (Gemini e Groq) que troca de modelo sozinho quando o principal falha.</li>
+            <li data-i18n="p8.l3">Next.js rodando no Cloudflare Workers (OpenNext), com testes de ponta a ponta em Playwright e de unidade em Vitest.</li>
+          </ul>
+          <div class="tags"><span>Next.js 15</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Mercado Pago</span><span>Bunny Stream</span><span>Cloudflare Workers</span><span>Playwright</span></div>
+          <div class="links">
+            <a class="link" href="https://jaguaraprova.com.br/" target="_blank" rel="noopener"><span data-i18n="visit">Acessar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <span class="link soft" data-i18n="private">Código privado</span>
+          </div>
+        </div>
+      </article>
     </div>
 
     <div class="more rv">
@@ -854,7 +903,7 @@ const I18N = {
     'tl3.t':'Technical Support','tl3.p':'Call center technical support at an internet provider: connection diagnostics, ticket logging and customer follow-up. Being on the user\'s end is what guides my product decisions today.',
     'tl4.t':'Systems Analysis and Development','tl4.w':'Bachelor\'s degree','tl4.p':'Software development, databases, information security and artificial intelligence. Thesis: HobbyHub, an academic social network in Django and React.',
     'tl5.t':'Computer Networks Technician','tl5.w':'Technical course','tl5.p':'Network configuration, server administration, firewall, VPN and virtualization. The infrastructure foundation I still use every day.',
-    'gal.eyebrow':'Gallery','gal.h2':'Six products.<br>One scroll.','gal.hint':'scroll to rotate<br>click to open','pj.eyebrow':'Work','pj.h2':'Things that are live.','pj.p':'Complete products, from database to deploy. Most in production, some with real clients using them every day.',
+    'gal.eyebrow':'Gallery','gal.h2':'Eight products.<br>One scroll.','gal.hint':'scroll to rotate<br>click to open','pj.eyebrow':'Work','pj.h2':'Things that are live.','pj.p':'Complete products, from database to deploy. Most in production, some with real clients using them every day.',
     'live':'live','client':'real client','visit':'Open','private':'Private code',
     'p1.k':'Multi-company time clock','p1.p':'Attendance SaaS, web and PWA, built for Brazil\'s Ordinance 671. Every punch is immutable and hash-chained; corrections create a new linked record, keeping the full trail.',
     'p1.l1':'Per-employee geofence validated server-side, anti-fraud selfie and an offline queue with automatic sync.',
@@ -877,6 +926,14 @@ const I18N = {
     'more.h':'Also built',
     'm1.t':'Mercado Livre Affiliate API','m1.p':'Converts product URLs into affiliate links by reverse-engineering the official panel. httpx on the hot path, Playwright only as fallback to renew the session.',
     'm2.p':'API with HMAC request signing to generate Shopee affiliate links, Swagger docs and CORS ready for the frontend.',
+    'p7.k':'Platform for personal trainers','p7.t':'FitPro','p7.p':'A system for personal trainers to follow their students end to end: workouts, meal plans, physical assessments and progress. Students get an e-mail invite and follow everything on the web or in the app.',
+    'p7.l1':'Physical assessment with the Pollock (7 skinfolds) and Guedes (3 skinfolds) protocols, with lean and fat mass calculated on the spot.',
+    'p7.l2':'TDEE calculator and macro targets, diets built from a food database, and progress photos.',
+    'p7.l3':'One NestJS API serves both the Next.js site and the React Native (Expo) app, with data isolated per trainer.',
+    'p8.k':'Prep platform for Brazilian university entrance exams','p8.t':'JaguarAprova','p8.p':'A study platform I build for a client: sales site, student area, teacher area and admin panel. It brings together video lessons, annotated questions, timed mock exams, flashcards and an AI tutor.',
+    'p8.l1':'Recurring subscriptions and one-off purchases by card or Pix through the Mercado Pago API, with access granted per course and per tool.',
+    'p8.l2':'Supabase with RLS on every table, videos on Bunny Stream and an AI tutor (Gemini and Groq) that switches models on its own when the main one fails.',
+    'p8.l3':'Next.js running on Cloudflare Workers (OpenNext), with end-to-end tests in Playwright and unit tests in Vitest.',
     'p6.b':'2026 campaign · real client','p6.k':'Official campaign website','p6.t':'Joel Constância · Official site','p6.p':'Website of a state representative candidate in Pernambuco, which I maintain and update throughout the campaign. It gathers the platform, interviews, WhatsApp entry, donations for the electoral crowdfunding and social links, with the legal data the election requires.','p6.l1':'Moved from pre-campaign to official campaign without downtime: number, party and content updated in production.','p6.l2':'Own domain, fast loading for mobile access and continuous deploy on every push.',
     'm4.p':'Academic social network connecting people with shared hobbies: authentication, post feed and interest search.',
     'm5.p':'Complete silver and perfume store: cart, inventory control, product filters and WhatsApp checkout.',
