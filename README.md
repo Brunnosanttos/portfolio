@@ -1,6 +1,6 @@
 # Portfólio · Bruno Santos
 
-Site no ar: https://brunosantos-dev.vercel.app
+Site no ar: https://brunosantos-dev.duckdns.org
 
 Site pessoal: um único `index.html` sem framework, com CSS e JavaScript embutidos, e capturas dos projetos em `img/`.
 
